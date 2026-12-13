@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Meherab Hossain
 
-<!--
-**meherabjim/meherabjim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack Software Engineer Intern at MetroNet Bangladesh, building web apps with React, Node.js, TypeScript, SQL and REST APIs. CSE graduate, United International University (2026).
 
-Here are some ideas to get you started:
+**Stack:** React, Next.js, Node.js, Express, NestJS, TypeScript, Tailwind CSS, Prisma, MySQL, PostgreSQL, Flutter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured projects**
+- sasdoor: door workshop ERP and customer website (Next.js, Express, Prisma, PostgreSQL)
+- ecommerce-platform: storefront and admin with the full order flow (Next.js, NestJS, PostgreSQL)
+- Smart-Cloud-POS: multi-store POS with role-based access (React, Node.js, MySQL)
+- ERP-Real-Estate: building cost estimator with PDF reports (React, TypeScript, Supabase)
+
+VSO Bangladesh Best Volunteer Award 2024 (5th nationally)
+LinkedIn: linkedin.com/in/meherab-hossain-b877a8415
